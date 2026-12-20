@@ -20,7 +20,7 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 
 ## Research interests
 
-![Perovskites, Ferroelectrics, TMDC layers, 1D nanowires, Nanotubes, 2D monolayers, 3D bulk crystals, Optical cavities, SERS, Photocatalysis, Defect engineering, Heterostructures, Surface science, Electronic structure, Quantum transport, Materials informatics](interests.svg)
+![Perovskites, Ferroelectrics, TMDC layers, 1D nanowires, Nanotubes, 2D monolayers, 3D bulk crystals, Optical cavities, SERS, Photocatalysis, Defect engineering, Battery electrodes, Surface science, Electrocatalysis (water splitting), Quantum transport, Materials informatics](interests.svg)
 
 ## Computational & engineering toolkit
 
