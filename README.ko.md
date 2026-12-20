@@ -2,7 +2,7 @@
 
 ![푸스파 라지 아디카리 박사 — 계산재료과학](banner.svg)
 
-[포트폴리오](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari)
+[Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari)
 
 ## 원자 하나가 빠지면 무엇이 달라질까요?
 
@@ -10,14 +10,16 @@
 
 네팔 트리부반대학교에서 연구를 시작해 한국 수원에 있는 **성균관대학교**에서 박사 학위를 받았습니다.
 
-## 주요 연구
+## 주요 논문
 
-| 재료 | 연구 주제 | 학술지 |
+| 연도 | 논문 | 학술지 |
 | --- | --- | --- |
-| 단층 MoS₂ | 화학적 식각을 이용한 결함 제어 | *Small Methods* · 2026 |
-| SrTiO₃ (001) | 열역학적 조건에 따른 표면 구조의 안정성 | *Advanced Science* · 2024 |
-| TiC 나노튜브 | 직경에 따른 전자 구조의 변화 | *Materials Today: Proceedings* · 2021 |
-| BiOBr | 구리, 은, 금 도핑에 따른 광학적 특성 변화 | [*Journal of Institute of Science and Technology* · 2018](https://doi.org/10.3126/jist.v22i2.19595) |
+| 2026 | [Defect-Engineered Monolayer MoS₂ via Chemical Etching](https://scholar.google.com/scholar?q=Defect-Engineered%20Monolayer%20MoS%E2%82%82%20via%20Chemical%20Etching) | Small Methods 10(4), e02137 |
+| 2024 | [Complete Mapping of Thermodynamic Stability of Ternary Oxide SrTiO₃ (001) Surface at Finite Temperatures](https://scholar.google.com/scholar?q=Complete%20Mapping%20of%20Thermodynamic%20Stability%20of%20Ternary%20Oxide%20SrTiO%E2%82%83%20(001)%20Surface%20at%20Finite%20Temperatures) | Advanced Science 11(41), 2405450 |
+| 2021 | [Half-Metallic and Magnetic Properties for Cu₂O Nanowire](https://scholar.google.com/scholar?q=Half-Metallic%20and%20Magnetic%20Properties%20for%20Cu%E2%82%82O%20Nanowire) | Materials Today: Proceedings 47, 6526–6535 |
+| 2021 | [Diameter Dependent Structural and Electronic Properties of TiC Nanotubes](https://scholar.google.com/scholar?q=Diameter%20Dependent%20Structural%20and%20Electronic%20Properties%20of%20TiC%20Nanotubes) | Materials Today: Proceedings 47, 6536–6544 |
+| 2019 | [Electronic and Structural Study of Hexagonal TiC Nanowires: Ab-Initio Study](https://scholar.google.com/scholar?q=Electronic%20and%20Structural%20Study%20of%20Hexagonal%20TiC%20Nanowires%3A%20Ab-Initio%20Study) | BIBECHANA 16, 7–14 |
+| 2018 | [First Principles Study of Electronic and Optical Properties of Pristine and X (Cu, Ag and Au) Doped BiOBr](https://doi.org/10.3126/jist.v22i2.19595) | Journal of Institute of Science and Technology 22(2), 63–69 |
 
 ## 연구 도구
 
