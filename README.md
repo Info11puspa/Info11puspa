@@ -31,7 +31,7 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 
 | Area | Tools and methods |
 | --- | --- |
-| **DFT & atomistic modelling** | ASE · VASP · Quantum ESPRESSO · QuantumATK · VNL · VESTA · Materials Studio |
+| **DFT & atomistic modelling** | ASE · VASP · Quantum ESPRESSO · QuantumATK · VNL · VESTA · Materials Studio · [Materials Square](https://www.materialssquare.com/) |
 | **Multiphysics & simulation** | COMSOL · ANSYS · Phase-field simulations · Molecular dynamics · Phonons · Thermodynamics |
 | **Machine learning** | PyTorch · TensorFlow · Scikit-learn · CGCNN · Reservoir computing |
 | **Data management, pipelines & analysis** | OriginPro · NumPy · Pandas · SciPy · Matplotlib · Data management · Data pipelines |
@@ -39,8 +39,8 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 | **Scientific computing** | Python · MATLAB · Fortran · Mathematica |
 | **Development & version control** | GitHub · VS Code · Jupyter · HTML5 |
 | **Design & CAD** | AutoCAD · Blender · SolidWorks |
-| **AI skills & research tools** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM · AI-assisted coding |
-| **Scientific publishing** | LaTeX · Overleaf · Mendeley · EndNote |
+| **AI skills & research tools** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM · AI-assisted coding · AI Skills |
+| **Scientific publishing** | LaTeX · Overleaf · Mendeley · EndNote · [Materials Project](https://materialsproject.org/) · [NIST Data](https://data.nist.gov/) · [Turnitin](https://www.turnitin.com/) |
 
 </details>
 

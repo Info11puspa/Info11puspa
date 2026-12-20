@@ -31,7 +31,7 @@
 
 | 분야 | 도구 및 방법 |
 | --- | --- |
-| **DFT 및 원자 모델링** | ASE · VASP · Quantum ESPRESSO · QuantumATK · VNL · VESTA · Materials Studio |
+| **DFT 및 원자 모델링** | ASE · VASP · Quantum ESPRESSO · QuantumATK · VNL · VESTA · Materials Studio · [Materials Square](https://www.materialssquare.com/) |
 | **다중물리 및 시뮬레이션** | COMSOL · ANSYS · 페이즈 필드 시뮬레이션 · 분자동역학 · 포논 계산 · 열역학 |
 | **머신러닝** | PyTorch · TensorFlow · Scikit-learn · CGCNN · 리저버 컴퓨팅 |
 | **데이터 관리, 파이프라인 및 분석** | OriginPro · NumPy · Pandas · SciPy · Matplotlib · 데이터 관리 · 데이터 파이프라인 |
@@ -39,8 +39,8 @@
 | **과학 계산** | Python · MATLAB · Fortran · Mathematica |
 | **개발 및 버전 관리** | GitHub · VS Code · Jupyter · HTML5 |
 | **설계 및 CAD** | AutoCAD · Blender · SolidWorks |
-| **AI 활용 역량 및 연구 도구** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM · AI 활용 코딩 |
-| **논문 작성 및 문헌 관리** | LaTeX · Overleaf · Mendeley · EndNote |
+| **AI 활용 역량 및 연구 도구** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM · AI 활용 코딩 · AI 활용 역량 |
+| **논문 작성 및 문헌 관리** | LaTeX · Overleaf · Mendeley · EndNote · [Materials Project](https://materialsproject.org/) · [NIST Data](https://data.nist.gov/) · [Turnitin](https://www.turnitin.com/) |
 
 </details>
 
