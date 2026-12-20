@@ -26,10 +26,6 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 
 ![Computational and engineering tools](toolkit.png)
 
-**[DMP-ESN · Co-authored paper ↗](https://github.com/info11pusp/Prunning-Tech/blob/main/experiment_page/paper.pdf)**  
-Rethinking Reservoir Pruning: A Dynamical Perspective for Echo State Networks  
-Sudip Laudari · Puspa Raj Adhikari
-
 <details>
 <summary>Full list of tools</summary>
 
@@ -38,11 +34,11 @@ Sudip Laudari · Puspa Raj Adhikari
 | **DFT & atomistic modelling** | ASE · VASP · Quantum ESPRESSO · QuantumATK · VNL · VESTA · Pymatgen · Materials Studio |
 | **Scientific computing** | Python · MATLAB · Fortran · Mathematica |
 | **Multiphysics & simulation** | COMSOL · ANSYS · Phase-field simulations · Molecular dynamics |
-| **Machine learning** | PyTorch · TensorFlow · Scikit-learn · CGCNN · Reservoir computing · [DMP-ESN ↗](https://github.com/info11pusp/Prunning-Tech/blob/main/experiment_page/paper.pdf) |
+| **Machine learning** | PyTorch · TensorFlow · Scikit-learn · CGCNN · Reservoir computing |
 | **Data management, pipelines & analysis** | OriginPro · NumPy · Pandas · SciPy · Matplotlib · Data management · Data pipelines |
 | **High-performance computing** | Linux · HPC · Ubuntu · Slurm · WinSCP · Parallel computing (MPI) · WSL |
 | **Development & version control** | GitHub · Git · VS Code · Jupyter · HTML5 |
-| **AI skills & research tools** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM · AI-assisted coding · Research synthesis |
+| **AI skills & research tools** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM · AI-assisted coding |
 | **Design & CAD** | AutoCAD · Blender · SolidWorks |
 | **Scientific publishing** | LaTeX · Overleaf · Mendeley · EndNote |
 
