@@ -1,6 +1,8 @@
 [English](README.md) · [한국어](README.ko.md)
 
-![푸스파 라지 아디카리 박사 — 강유전체 박막과 표면 전하 차폐 개념도](banner.ko.svg)
+> **“연구란 모두가 본 것을 보고, 아무도 생각하지 못한 것을 생각하는 것이다.”**
+
+![푸스파 라지 아디카리 (PhD) — 강유전체 박막과 표면 전하 차폐 개념도](banner.ko.svg)
 
 [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [이메일](mailto:info11puspa@gmail.com)
 

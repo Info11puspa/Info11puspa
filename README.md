@@ -1,6 +1,8 @@
 [English](README.md) · [한국어](README.ko.md)
 
-![Dr. Puspa Raj Adhikari — ferroelectric thin films and surface screening, schematic](banner.svg)
+> **“Research is to see what everybody else has seen, and to think what nobody else has thought.”**
+
+![Puspa Raj Adhikari (PhD) — ferroelectric thin films and surface screening, schematic](banner.svg)
 
 [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11puspa@gmail.com)
 
