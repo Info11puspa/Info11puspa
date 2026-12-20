@@ -1,28 +1,31 @@
 [English](README.md) · [한국어](README.ko.md)
 
-![Dr. Puspa Raj Adhikari — Computational Materials Science](banner.svg)
+![Dr. Puspa Raj Adhikari — sulfur vacancy in monolayer MoS₂, schematic](banner.svg)
 
-<p align="center">
-<a href="https://info11puspa.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-112638?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
-<a href="https://scholar.google.com/citations?user=czUGZyMAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-2856A6?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white"></a>
-<a href="https://www.linkedin.com/in/info11puspa/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0769A8?style=for-the-badge"></a>
-<a href="https://www.researchgate.net/profile/Puspa-Adhikari"><img alt="ResearchGate" src="https://img.shields.io/badge/ResearchGate-00796B?style=for-the-badge&amp;logo=researchgate&amp;logoColor=white"></a>
-</p>
+[Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11puspa@gmail.com)
 
 ## What changes when one atom is missing?
 
-I use first-principles calculations to study how small changes in atomic structure affect a material’s electronic properties. My work spans defects in two-dimensional semiconductors, oxide surfaces and polarization in ferroelectric thin films.
+In a sheet of MoS₂, removing one sulfur atom leaves three neighboring molybdenum atoms with a different bonding environment. I use density functional theory (DFT) to ask how changes like this affect electronic states, surface stability and the behavior of materials.
 
 I earned my PhD at **Sungkyunkwan University** in Suwon, South Korea. My research journey began at Tribhuvan University in Nepal.
 
-## Selected research
+## Three questions behind my research
 
-| Material | Research question | Publication |
+| Defects in 2D materials | Oxide surfaces | Ferroelectric thin films |
 | --- | --- | --- |
-| Monolayer MoS₂ | How can chemical etching introduce defects into a single layer? | *Small Methods* · 2026 |
-| SrTiO₃ (001) | Which surface structures are stable under different thermodynamic conditions? | *Advanced Science* · 2024 |
-| TiC nanotubes | How does diameter affect electronic structure? | *Materials Today: Proceedings* · 2021 |
-| BiOBr | How do copper, silver and gold dopants change optical properties? | [*Journal of Institute of Science and Technology* · 2018](https://doi.org/10.3126/jist.v22i2.19595) |
+| How does a vacancy change the electronic states of a monolayer? | Which arrangement of surface atoms is stable at a given temperature? | How does polarization respond as a film gets thinner? |
+
+## Selected publications
+
+| Year | Paper | Journal |
+| --- | --- | --- |
+| 2026 | [Defect-Engineered Monolayer MoS₂ via Chemical Etching](https://scholar.google.com/scholar?q=Defect-Engineered%20Monolayer%20MoS%E2%82%82%20via%20Chemical%20Etching) | Small Methods 10(4), e02137 |
+| 2024 | [Complete Mapping of Thermodynamic Stability of Ternary Oxide SrTiO₃ (001) Surface at Finite Temperatures](https://scholar.google.com/scholar?q=Complete%20Mapping%20of%20Thermodynamic%20Stability%20of%20Ternary%20Oxide%20SrTiO%E2%82%83%20(001)%20Surface%20at%20Finite%20Temperatures) | Advanced Science 11(41), 2405450 |
+| 2021 | [Half-Metallic and Magnetic Properties for Cu₂O Nanowire](https://scholar.google.com/scholar?q=Half-Metallic%20and%20Magnetic%20Properties%20for%20Cu%E2%82%82O%20Nanowire) | Materials Today: Proceedings 47, 6526–6535 |
+| 2021 | [Diameter Dependent Structural and Electronic Properties of TiC Nanotubes](https://scholar.google.com/scholar?q=Diameter%20Dependent%20Structural%20and%20Electronic%20Properties%20of%20TiC%20Nanotubes) | Materials Today: Proceedings 47, 6536–6544 |
+| 2019 | [Electronic and Structural Study of Hexagonal TiC Nanowires: Ab-Initio Study](https://scholar.google.com/scholar?q=Electronic%20and%20Structural%20Study%20of%20Hexagonal%20TiC%20Nanowires%3A%20Ab-Initio%20Study) | BIBECHANA 16, 7–14 |
+| 2018 | [First Principles Study of Electronic and Optical Properties of Pristine and X (Cu, Ag and Au) Doped BiOBr](https://doi.org/10.3126/jist.v22i2.19595) | Journal of Institute of Science and Technology 22(2), 63–69 |
 
 ## Computational toolkit
 
