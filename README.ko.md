@@ -26,19 +26,23 @@
 
 ![연구 및 엔지니어링 도구](toolkit.ko.png)
 
+**[DMP-ESN · 공동 저자 논문 ↗](https://github.com/info11pusp/Prunning-Tech/blob/main/experiment_page/paper.pdf)**  
+Rethinking Reservoir Pruning: A Dynamical Perspective for Echo State Networks  
+Sudip Laudari · Puspa Raj Adhikari
+
 <details>
 <summary>전체 도구 목록</summary>
 
 | 분야 | 도구 및 방법 |
 | --- | --- |
-| **과학 계산** | Python · MATLAB · Fortran · Mathematica |
 | **DFT 및 원자 모델링** | ASE · VASP · Quantum ESPRESSO · QuantumATK · VNL · VESTA · Pymatgen · Materials Studio |
-| **다중물리 및 시뮬레이션** | COMSOL · ANSYS · 페이즈 필드 시뮬레이션 |
-| **머신러닝** | PyTorch · TensorFlow · Scikit-learn · CGCNN |
-| **데이터 분석 및 시각화** | OriginPro · NumPy · Pandas · SciPy · Matplotlib |
-| **고성능 컴퓨팅** | Linux · 고성능 컴퓨팅 · Ubuntu · Slurm · WinSCP |
-| **개발 및 버전 관리** | GitHub · Git · VS Code · Jupyter |
-| **AI 연구 도구** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM |
+| **과학 계산** | Python · MATLAB · Fortran · Mathematica |
+| **다중물리 및 시뮬레이션** | COMSOL · ANSYS · 페이즈 필드 시뮬레이션 · 분자동역학 |
+| **머신러닝** | PyTorch · TensorFlow · Scikit-learn · CGCNN · 리저버 컴퓨팅 · [DMP-ESN ↗](https://github.com/info11pusp/Prunning-Tech/blob/main/experiment_page/paper.pdf) |
+| **데이터 관리, 파이프라인 및 분석** | OriginPro · NumPy · Pandas · SciPy · Matplotlib · 데이터 관리 · 데이터 파이프라인 |
+| **고성능 컴퓨팅** | Linux · 고성능 컴퓨팅 · Ubuntu · Slurm · WinSCP · 병렬 계산 (MPI) · WSL |
+| **개발 및 버전 관리** | GitHub · Git · VS Code · Jupyter · HTML5 |
+| **AI 활용 역량 및 연구 도구** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM · AI 활용 코딩 · 연구 자료 종합 |
 | **설계 및 CAD** | AutoCAD · Blender · SolidWorks |
 | **논문 작성 및 문헌 관리** | LaTeX · Overleaf · Mendeley · EndNote |
 
