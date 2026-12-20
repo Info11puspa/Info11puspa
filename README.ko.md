@@ -18,6 +18,34 @@
 | --- | --- | --- |
 | 조건이 바뀌어도 안정적인 원자 구조는 무엇일까요? | 결정 구조로 재료의 특성을 예측할 수 있을까요? | 전자 상태는 재료의 거동을 어떻게 결정할까요? |
 
+## 연구 관심 분야
+
+![페로브스카이트, 강유전체, 전이금속 이칼코게나이드 층, 1차원 나노와이어, 나노튜브, 2차원 단일층, 3차원 벌크 결정, 광학 공동, 표면증강 라만 산란, 광촉매, 결함 제어, 이종 구조, 표면과학, 전자 구조, 양자 수송, 재료 정보학](interests.ko.svg)
+
+## 연구 및 엔지니어링 도구
+
+![연구 및 엔지니어링 도구](toolkit.ko.png)
+
+<details>
+<summary>전체 도구 목록</summary>
+
+| 분야 | 도구 및 방법 |
+| --- | --- |
+| **과학 계산** | Python · MATLAB · Fortran · Mathematica |
+| **DFT 및 원자 모델링** | ASE · VASP · Quantum ESPRESSO · QuantumATK · VNL · VESTA · Pymatgen · Materials Studio |
+| **다중물리 및 시뮬레이션** | COMSOL · ANSYS · 페이즈 필드 시뮬레이션 |
+| **머신러닝** | PyTorch · TensorFlow · Scikit-learn · CGCNN |
+| **데이터 분석 및 시각화** | OriginPro · NumPy · Pandas · SciPy · Matplotlib |
+| **고성능 컴퓨팅** | Linux · 고성능 컴퓨팅 · Ubuntu · Slurm · WinSCP |
+| **개발 및 버전 관리** | GitHub · Git · VS Code · Jupyter |
+| **AI 연구 도구** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM |
+| **설계 및 CAD** | AutoCAD · Blender · SolidWorks |
+| **논문 작성 및 문헌 관리** | LaTeX · Overleaf · Mendeley · EndNote |
+
+</details>
+
+<sub>[Devicon](https://github.com/devicons/devicon) · [MIT](Devicon-LICENSE.txt)</sub>
+
 ## 주요 프로젝트
 
 <table>
@@ -45,12 +73,6 @@
 | 2021 | [TiC 나노튜브의 직경에 따른 구조적·전자적 특성](https://scholar.google.com/scholar?q=Diameter%20Dependent%20Structural%20and%20Electronic%20Properties%20of%20TiC%20Nanotubes) | Materials Today: Proceedings 47, 6536–6544 |
 | 2019 | [육각형 TiC 나노와이어의 전자 구조와 원자 구조에 관한 제일원리 연구](https://scholar.google.com/scholar?q=Electronic%20and%20Structural%20Study%20of%20Hexagonal%20TiC%20Nanowires%3A%20Ab-Initio%20Study) | BIBECHANA 16, 7–14 |
 | 2018 | [순수 BiOBr 및 X(Cu, Ag, Au)가 도핑된 BiOBr의 전자적·광학적 특성에 관한 제일원리 연구](https://doi.org/10.3126/jist.v22i2.19595) | Journal of Institute of Science and Technology 22(2), 63–69 |
-
-## 계산 도구
-
-**전자 구조** · 밀도범함수이론, VASP, Quantum ESPRESSO  
-**원자 구조 모델링** · VESTA, 결정 구조, 표면 및 결함  
-**과학 계산** · 파이썬, 데이터 분석 및 머신러닝
 
 ## 공동 연구 및 자문
 

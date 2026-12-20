@@ -18,6 +18,34 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 | --- | --- | --- |
 | Which atomic structures remain stable as conditions change? | Can we predict material properties from crystal structures? | How do electronic states give rise to a material’s behavior? |
 
+## Research interests
+
+![Perovskites, Ferroelectrics, TMDC layers, 1D nanowires, Nanotubes, 2D monolayers, 3D bulk crystals, Optical cavities, SERS, Photocatalysis, Defect engineering, Heterostructures, Surface science, Electronic structure, Quantum transport, Materials informatics](interests.svg)
+
+## Computational & engineering toolkit
+
+![Computational and engineering tools](toolkit.png)
+
+<details>
+<summary>Full list of tools</summary>
+
+| Area | Tools and methods |
+| --- | --- |
+| **Scientific computing** | Python · MATLAB · Fortran · Mathematica |
+| **DFT & atomistic modelling** | ASE · VASP · Quantum ESPRESSO · QuantumATK · VNL · VESTA · Pymatgen · Materials Studio |
+| **Multiphysics & simulation** | COMSOL · ANSYS · Phase-field simulations |
+| **Machine learning** | PyTorch · TensorFlow · Scikit-learn · CGCNN |
+| **Data analysis & plotting** | OriginPro · NumPy · Pandas · SciPy · Matplotlib |
+| **High-performance computing** | Linux · HPC · Ubuntu · Slurm · WinSCP |
+| **Development & version control** | GitHub · Git · VS Code · Jupyter |
+| **AI research assistants** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM |
+| **Design & CAD** | AutoCAD · Blender · SolidWorks |
+| **Scientific publishing** | LaTeX · Overleaf · Mendeley · EndNote |
+
+</details>
+
+<sub>[Devicon](https://github.com/devicons/devicon) · [MIT](Devicon-LICENSE.txt)</sub>
+
 ## Featured Portfolio
 
 <table>
@@ -45,12 +73,6 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 | 2021 | [Diameter Dependent Structural and Electronic Properties of TiC Nanotubes](https://scholar.google.com/scholar?q=Diameter%20Dependent%20Structural%20and%20Electronic%20Properties%20of%20TiC%20Nanotubes) | Materials Today: Proceedings 47, 6536–6544 |
 | 2019 | [Electronic and Structural Study of Hexagonal TiC Nanowires: Ab-Initio Study](https://scholar.google.com/scholar?q=Electronic%20and%20Structural%20Study%20of%20Hexagonal%20TiC%20Nanowires%3A%20Ab-Initio%20Study) | BIBECHANA 16, 7–14 |
 | 2018 | [First Principles Study of Electronic and Optical Properties of Pristine and X (Cu, Ag and Au) Doped BiOBr](https://doi.org/10.3126/jist.v22i2.19595) | Journal of Institute of Science and Technology 22(2), 63–69 |
-
-## Computational toolkit
-
-**Electronic structure** · Density functional theory, VASP, Quantum ESPRESSO  
-**Atomistic modelling** · VESTA, crystal structures, surfaces and defects  
-**Scientific computing** · Python, data analysis and machine learning
 
 ## Collaborate with me
 
