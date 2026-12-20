@@ -16,6 +16,23 @@
 | --- | --- | --- |
 | 조건이 바뀌어도 안정적인 원자 구조는 무엇일까요? | 결정 구조로 재료의 특성을 예측할 수 있을까요? | 전자 상태는 재료의 거동을 어떻게 결정할까요? |
 
+## 주요 프로젝트
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="https://github.com/info11pusp/Prunning-Tech"><img src="project-0.svg" alt="DMP-ESN"><br><strong>DMP-ESN ↗</strong></a><br><sub>공동 연구 · 포크</sub><br>가지치기가 에코 상태 네트워크의 동역학에 미치는 영향을 수딥 라우다리와 함께 연구했습니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/info11pusp/CGCNN_tutorial"><img src="project-1.svg" alt="결정 그래프 신경망"><br><strong>결정 그래프 신경망 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>결정 구조를 그래프로 변환하고 특징을 추출해 모델을 학습합니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/info11pusp/Python-Softcode"><img src="project-2.svg" alt="파이썬 코드 모음"><br><strong>파이썬 코드 모음 ↗</strong></a><br><sub>직접 작성</sub><br>유니코드 텍스트 처리 예제와 파이썬 활용 팁을 직접 정리했습니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/info11pusp/Machine_Learning_all_in_one"><img src="project-3.svg" alt="머신러닝"><br><strong>머신러닝 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>컴퓨터 비전, 객체 탐지, 그래프 신경망 예제를 살펴봅니다.</td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://github.com/info11pusp/Data-Science"><img src="project-4.svg" alt="데이터 과학"><br><strong>데이터 과학 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>회귀와 분류 기법을 비교하고 타이타닉 승객의 생존 여부를 예측합니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/info11pusp/MLOps"><img src="project-5.svg" alt="MLOps"><br><strong>MLOps ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>모델 배포부터 모니터링과 알림 설정까지 살펴봅니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/info11pusp/Beginner-Data-Science-Projects"><img src="project-6.svg" alt="데이터 분석 실습"><br><strong>데이터 분석 실습 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>숙소 후기의 감성을 분석하고 고객 이탈을 예측합니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/info11pusp?tab=repositories"><img src="project-7.svg" alt="전체 저장소"><br><strong>전체 저장소 ↗</strong></a><br><sub>전체 보기</sub><br>GitHub에서 모든 저장소를 확인하세요.</td>
+</tr>
+</table>
+
 ## 주요 논문
 
 | 연도 | 논문 | 학술지 |
@@ -32,12 +49,6 @@
 **전자 구조** · 밀도범함수이론, VASP, Quantum ESPRESSO  
 **원자 구조 모델링** · VESTA, 결정 구조, 표면 및 결함  
 **과학 계산** · 파이썬, 데이터 분석 및 머신러닝
-
-## 코드와 학습 자료
-
-- [Python Softcode](https://github.com/info11pusp/Python-Softcode) — 제가 정리한 파이썬 활용 팁입니다.
-- [결정 그래프 신경망](https://github.com/info11pusp/CGCNN_tutorial) — 결정 구조를 그래프로 표현하는 방법을 다룬 튜토리얼의 포크입니다.
-- [머신러닝 예제](https://github.com/info11pusp/Machine_Learning_all_in_one) — 컴퓨터 비전과 그래프 신경망 관련 예제 모음의 포크입니다.
 
 ## 공동 연구 및 자문
 
