@@ -31,15 +31,15 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 
 | Area | Tools and methods |
 | --- | --- |
-| **DFT & atomistic modelling** | ASE · VASP · Quantum ESPRESSO · QuantumATK · VNL · VESTA · Pymatgen · Materials Studio |
-| **Scientific computing** | Python · MATLAB · Fortran · Mathematica |
-| **Multiphysics & simulation** | COMSOL · ANSYS · Phase-field simulations · Molecular dynamics |
+| **DFT & atomistic modelling** | ASE · VASP · Quantum ESPRESSO · QuantumATK · VNL · VESTA · Materials Studio |
+| **Multiphysics & simulation** | COMSOL · ANSYS · Phase-field simulations · Molecular dynamics · Phonons · Thermodynamics |
 | **Machine learning** | PyTorch · TensorFlow · Scikit-learn · CGCNN · Reservoir computing |
 | **Data management, pipelines & analysis** | OriginPro · NumPy · Pandas · SciPy · Matplotlib · Data management · Data pipelines |
 | **High-performance computing** | Linux · HPC · Ubuntu · Slurm · WinSCP · Parallel computing (MPI) · WSL |
-| **Development & version control** | GitHub · Git · VS Code · Jupyter · HTML5 |
-| **AI skills & research tools** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM · AI-assisted coding |
+| **Scientific computing** | Python · MATLAB · Fortran · Mathematica |
+| **Development & version control** | GitHub · VS Code · Jupyter · HTML5 |
 | **Design & CAD** | AutoCAD · Blender · SolidWorks |
+| **AI skills & research tools** | ChatGPT · Claude · Gemini · Codex · GitHub Copilot · NotebookLM · AI-assisted coding |
 | **Scientific publishing** | LaTeX · Overleaf · Mendeley · EndNote |
 
 </details>
