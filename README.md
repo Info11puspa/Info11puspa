@@ -1,20 +1,20 @@
 [English](README.md) · [한국어](README.ko.md)
 
-![Dr. Puspa Raj Adhikari — sulfur vacancy in monolayer MoS₂, schematic](banner.svg)
+![Dr. Puspa Raj Adhikari — ferroelectric thin films and surface screening, schematic](banner.svg)
 
 [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11puspa@gmail.com)
 
-## What changes when one atom is missing?
-
-In a sheet of MoS₂, removing one sulfur atom leaves three neighboring molybdenum atoms with a different bonding environment. I use density functional theory (DFT) to ask how changes like this affect electronic states, surface stability and the behavior of materials.
+I combine materials science, density functional theory (DFT) simulations and machine learning to understand how atoms and electrons shape the properties of materials and to design new materials for electronic devices.
 
 I earned my PhD at **Sungkyunkwan University** in Suwon, South Korea. My research journey began at Tribhuvan University in Nepal.
 
-## Three questions behind my research
+## Can a thinner film still hold a bit?
 
-| Defects in 2D materials | Oxide surfaces | Ferroelectric thin films |
+I study how to keep ferroelectric films polarized as devices shrink. With poor surface screening, an ultrathin film can lose its stable polarization. A memory cell that relies on it can then lose the stored bit. At the same low thickness, charge from the environment can screen the opposing electric field and restore a stable polarization. My approach is to engineer the film and its surroundings together. [Related experimental work](https://doi.org/10.1103/PhysRevLett.107.187602)
+
+| 01 · DFT simulations | 02 · Machine learning | 03 · Quantum mechanics |
 | --- | --- | --- |
-| How does a vacancy change the electronic states of a monolayer? | Which arrangement of surface atoms is stable at a given temperature? | How does polarization respond as a film gets thinner? |
+| Which atomic structures remain stable as conditions change? | Can we predict material properties from crystal structures? | How do electronic states give rise to a material’s behavior? |
 
 ## Selected publications
 
