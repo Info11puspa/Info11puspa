@@ -72,6 +72,16 @@ Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
 </tr>
 </table>
 
+## 기여 활동
+
+![지난 1년간의 GitHub 기여 활동](contribution-activity.svg)
+
+## GitHub 통계
+
+![GitHub 기여 및 저장소 통계](github-stats.svg)
+
+<sub>기여 횟수는 지난 1년을 기준으로 하며, 카드는 매일 GitHub 데이터로 갱신됩니다.</sub>
+
 ## 주요 논문
 
 | 연도 | 논문 | 학술지 |
@@ -86,6 +96,8 @@ Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
 ## 공동 연구 및 자문
 
 강유전체, 산화물 표면 및 이차원 반도체 분야의 공동 연구와 자문을 환영합니다. 연구 중인 재료와 해결하고 싶은 질문을 [이메일](mailto:info11pusp@skku.edu)로 알려 주세요.
+
+
 
 
 
