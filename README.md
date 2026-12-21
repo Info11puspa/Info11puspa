@@ -17,10 +17,16 @@ I work at the intersection of materials science, density functional theory (DFT)
 I study how to keep ferroelectric films polarized as devices shrink. With poor surface screening, an ultrathin film can lose its stable polarization. A memory cell that relies on it can then lose the stored bit. At the same low thickness, charge from the environment can screen the opposing electric field and restore a stable polarization. My approach is to engineer the film and its surroundings together. [Related experimental work](https://doi.org/10.1103/PhysRevLett.107.187602)
 
 
-| **01 · DFT simulations** | **02 · Machine learning & AI** | **03 · Quantum mechanics** |
-| :---: | :---: | :---: |
-| $\displaystyle \left[-\frac{\hbar^2}{2m_e}\nabla^2+V_{\mathrm{eff}}[n]\right]\varphi_i=\varepsilon_i\varphi_i$ | $\displaystyle \text{Atoms}\;\longrightarrow\;\mathcal G=(V,E)\;\longrightarrow\;\hat y$ | $\displaystyle i\hbar\frac{\partial\Psi}{\partial t}=\hat H\Psi$ |
-| Kohn–Sham equation | Crystal graph → neural network → property | Schrödinger equation |
+<p align="center"><img src="Research-flow-v2.gif" alt="Animated DFT, crystal graph neural network and quantum mechanics" width="100%"></p>
+
+<details>
+<summary>Copy the equations and labels</summary>
+
+Kohn–Sham: [-ℏ²∇²/(2mₑ) + Veff[n]]φᵢ = εᵢφᵢ  
+Crystal graph neural network: Atoms → Graph → Neural network → Property  
+Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
+
+</details>
 
 ## Research interests
 

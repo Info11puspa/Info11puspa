@@ -16,10 +16,16 @@
 
 소자가 작아져도 강유전체 박막의 분극을 유지하는 방법을 연구합니다. 표면 전하가 충분히 차폐되지 않으면 초박막에서 안정적인 분극이 사라질 수 있습니다. 이 경우 분극을 이용하는 메모리 셀은 저장된 정보를 잃을 수 있습니다. 두께가 같아도 주변 환경에서 공급된 전하가 탈분극장을 차폐하면 안정적인 분극을 회복할 수 있습니다. 이를 위해 박막과 주변 환경을 함께 설계합니다. [관련 실험 연구](https://doi.org/10.1103/PhysRevLett.107.187602)
 
-| **01 · DFT 시뮬레이션** | **02 · 머신러닝 및 AI** | **03 · 양자역학** |
-| :---: | :---: | :---: |
-| $\displaystyle \left[-\frac{\hbar^2}{2m_e}\nabla^2+V_{\mathrm{eff}}[n]\right]\varphi_i=\varepsilon_i\varphi_i$ | $\displaystyle \text{Atoms}\;\longrightarrow\;\mathcal G=(V,E)\;\longrightarrow\;\hat y$ | $\displaystyle i\hbar\frac{\partial\Psi}{\partial t}=\hat H\Psi$ |
-| 콘–샴 방정식 | 결정 그래프 → 신경망 → 물성 예측 | 슈뢰딩거 방정식 |
+<p align="center"><img src="Research-flow-v2.gif" alt="Animated DFT, crystal graph neural network and quantum mechanics" width="100%"></p>
+
+<details>
+<summary>방정식과 설명 복사하기</summary>
+
+Kohn–Sham: [-ℏ²∇²/(2mₑ) + Veff[n]]φᵢ = εᵢφᵢ  
+Crystal graph neural network: Atoms → Graph → Neural network → Property  
+Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
+
+</details>
 
 ## 연구 관심 분야
 
