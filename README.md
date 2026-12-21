@@ -135,12 +135,3 @@ How do copper, silver and gold change the way BiOBr responds to light?
 
 </details>
 
-## Collaborate with me
-
-I welcome research collaborations and consulting enquiries on ferroelectric materials, oxide surfaces and 2D semiconductors. [Email me](mailto:info11pusp@skku.edu) with the material you are studying and the question you want to answer.
-
-
-
-
-
-
