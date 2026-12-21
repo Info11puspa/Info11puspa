@@ -1,8 +1,10 @@
 [English](README.md) · [한국어](README.ko.md)
 
+[Open the complete interactive profile ↗](https://info11puspa.github.io/profile.html)
+
 > **“Research is to see what everybody else has seen, and to think what nobody else has thought.”**
 
-![Puspa Raj Adhikari (PhD) — ferroelectric thin films and surface screening, schematic](banner.svg)
+[![Ferroelectric thin film animation](Ferroelectric-animated.gif)](https://info11puspa.github.io/profile.html)
 
 [Website](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11pusp@skku.edu)
 
@@ -17,6 +19,8 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 | 01 · DFT simulations | 02 · Machine learning | 03 · Quantum mechanics |
 | --- | --- | --- |
 | Which atomic structures remain stable as conditions change? | Can we predict material properties from crystal structures? | How do electronic states give rise to a material’s behavior? |
+
+[![DFT, machine learning and quantum mechanics](Research-animated.gif)](https://info11puspa.github.io/profile.html)
 
 ## Research interests
 
