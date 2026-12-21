@@ -1,10 +1,10 @@
-[English](README.md) · [한국어](README.ko.md)
+<p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a></p>
 
 [전체 interactive profile खोल्नुहोस् ↗](https://info11puspa.github.io/ko.html)
 
-> **“연구란 모두가 본 것을 보고, 아무도 생각하지 못한 것을 생각하는 것이다.”**
+<p align="center"><em><strong>“연구란 모두가 본 것을 보고, 아무도 생각하지 못한 것을 생각하는 것이다.”</strong></em></p>
 
-[![강유전체 박막 애니मेसन](Ferroelectric-animated.gif)](https://info11puspa.github.io/profile.html)
+<a href="https://info11puspa.github.io/ko.html"><img src="Ferroelectric-animated.gif" alt="강유전체 박막의 분극 회복" width="680"></a>
 
 [Website](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [이메일](mailto:info11pusp@skku.edu)
 
@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | 조건이 바뀌어도 안정적인 원자 구조는 무엇일까요? | 결정 구조로 재료의 특성을 예측할 수 있을까요? | 전자 상태는 재료의 거동을 어떻게 결정할까요? |
 
-[![DFT, मशीन लर्निङ र क्वान्टम मेकानिक्स](Research-animated.gif)](https://info11puspa.github.io/profile.html)
+<a href="https://info11puspa.github.io/ko.html"><img src="Research-animated.gif" alt="DFT, 머신러닝, 양자역학" width="100%"></a>
 
 ## 연구 관심 분야
 

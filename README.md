@@ -1,10 +1,10 @@
-[English](README.md) · [한국어](README.ko.md)
+<p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a></p>
 
-[Open the complete interactive profile ↗](https://info11puspa.github.io/profile.html)
+<p align="center"><a href="https://info11puspa.github.io/profile.html"><strong>▶ Explore the interactive profile</strong></a></p>
 
-> **“Research is to see what everybody else has seen, and to think what nobody else has thought.”**
+<p align="center"><em><strong>“Research is to see what everybody else has seen, and to think what nobody else has thought.”</strong></em></p>
 
-[![Ferroelectric thin film animation](Ferroelectric-animated.gif)](https://info11puspa.github.io/profile.html)
+<a href="https://info11puspa.github.io/profile.html"><img src="Ferroelectric-animated.gif" alt="Ferroelectric thin film recovery" width="680"></a>
 
 [Website](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11pusp@skku.edu)
 
@@ -16,11 +16,8 @@ I earned my PhD at **Sungkyunkwan University** in Suwon, South Korea. My researc
 
 I study how to keep ferroelectric films polarized as devices shrink. With poor surface screening, an ultrathin film can lose its stable polarization. A memory cell that relies on it can then lose the stored bit. At the same low thickness, charge from the environment can screen the opposing electric field and restore a stable polarization. My approach is to engineer the film and its surroundings together. [Related experimental work](https://doi.org/10.1103/PhysRevLett.107.187602)
 
-| 01 · DFT simulations | 02 · Machine learning | 03 · Quantum mechanics |
-| --- | --- | --- |
-| Which atomic structures remain stable as conditions change? | Can we predict material properties from crystal structures? | How do electronic states give rise to a material’s behavior? |
 
-[![DFT, machine learning and quantum mechanics](Research-animated.gif)](https://info11puspa.github.io/profile.html)
+<a href="https://info11puspa.github.io/profile.html"><img src="Research-animated.gif" alt="DFT, machine learning and quantum mechanics" width="100%"></a>
 
 ## Research interests
 
