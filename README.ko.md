@@ -4,7 +4,7 @@
 
 ![푸스파 라지 아디카리 (PhD) — 강유전체 박막과 표면 전하 차폐 개념도](banner.ko.svg)
 
-[Website](https://info11pusp.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [이메일](mailto:info11pusp@skku.edu)
+[Website](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [이메일](mailto:info11pusp@skku.edu)
 
 저는 재료과학과 밀도범함수이론(DFT) 시뮬레이션, 머신러닝을 결합해 연구합니다. 원자 구조가 재료의 특성을 어떻게 결정하는지 밝히고, 이를 바탕으로 전자소자용 소재를 설계합니다.
 
@@ -50,16 +50,16 @@
 
 <table>
 <tr>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/Prunning-Tech"><img src="project-0.svg" alt="DMP-ESN"><br><strong>DMP-ESN ↗</strong></a><br><sub>공동 연구 · 포크</sub><br>가지치기가 에코 상태 네트워크의 동역학에 미치는 영향을 수딥 라우다리와 함께 연구했습니다.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/CGCNN_tutorial"><img src="project-1.svg" alt="결정 그래프 신경망"><br><strong>결정 그래프 신경망 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>결정 구조를 그래프로 변환하고 특징을 추출해 모델을 학습합니다.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/Python-Softcode"><img src="project-2.svg" alt="파이썬 코드 모음"><br><strong>파이썬 코드 모음 ↗</strong></a><br><sub>직접 작성</sub><br>유니코드 텍스트 처리 예제와 파이썬 활용 팁을 직접 정리했습니다.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/Machine_Learning_all_in_one"><img src="project-3.svg" alt="머신러닝"><br><strong>머신러닝 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>컴퓨터 비전, 객체 탐지, 그래프 신경망 예제를 살펴봅니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/Prunning-Tech"><img src="project-0.svg" alt="DMP-ESN"><br><strong>DMP-ESN ↗</strong></a><br><sub>공동 연구 · 포크</sub><br>가지치기가 에코 상태 네트워크의 동역학에 미치는 영향을 수딥 라우다리와 함께 연구했습니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/CGCNN_tutorial"><img src="project-1.svg" alt="결정 그래프 신경망"><br><strong>결정 그래프 신경망 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>결정 구조를 그래프로 변환하고 특징을 추출해 모델을 학습합니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/Python-Softcode"><img src="project-2.svg" alt="파이썬 코드 모음"><br><strong>파이썬 코드 모음 ↗</strong></a><br><sub>직접 작성</sub><br>유니코드 텍스트 처리 예제와 파이썬 활용 팁을 직접 정리했습니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/Machine_Learning_all_in_one"><img src="project-3.svg" alt="머신러닝"><br><strong>머신러닝 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>컴퓨터 비전, 객체 탐지, 그래프 신경망 예제를 살펴봅니다.</td>
 </tr>
 <tr>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/Data-Science"><img src="project-4.svg" alt="데이터 과학"><br><strong>데이터 과학 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>회귀와 분류 기법을 비교하고 타이타닉 승객의 생존 여부를 예측합니다.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/MLOps"><img src="project-5.svg" alt="MLOps"><br><strong>MLOps ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>모델 배포부터 모니터링과 알림 설정까지 살펴봅니다.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/Beginner-Data-Science-Projects"><img src="project-6.svg" alt="데이터 분석 실습"><br><strong>데이터 분석 실습 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>숙소 후기의 감성을 분석하고 고객 이탈을 예측합니다.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp?tab=repositories"><img src="project-7.svg" alt="전체 저장소"><br><strong>전체 저장소 ↗</strong></a><br><sub>전체 보기</sub><br>GitHub에서 모든 저장소를 확인하세요.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/Data-Science"><img src="project-4.svg" alt="데이터 과학"><br><strong>데이터 과학 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>회귀와 분류 기법을 비교하고 타이타닉 승객의 생존 여부를 예측합니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/MLOps"><img src="project-5.svg" alt="MLOps"><br><strong>MLOps ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>모델 배포부터 모니터링과 알림 설정까지 살펴봅니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/Beginner-Data-Science-Projects"><img src="project-6.svg" alt="데이터 분석 실습"><br><strong>데이터 분석 실습 ↗</strong></a><br><sub>학습 자료 · 포크</sub><br>숙소 후기의 감성을 분석하고 고객 이탈을 예측합니다.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa?tab=repositories"><img src="project-7.svg" alt="전체 저장소"><br><strong>전체 저장소 ↗</strong></a><br><sub>전체 보기</sub><br>GitHub에서 모든 저장소를 확인하세요.</td>
 </tr>
 </table>
 

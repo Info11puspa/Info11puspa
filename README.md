@@ -4,7 +4,7 @@
 
 ![Puspa Raj Adhikari (PhD) — ferroelectric thin films and surface screening, schematic](banner.svg)
 
-[Website](https://info11pusp.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11pusp@skku.edu)
+[Website](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11pusp@skku.edu)
 
 I combine materials science, density functional theory (DFT) simulations and machine learning to understand how atoms and electrons shape the properties of materials and to design new materials for electronic devices.
 
@@ -50,16 +50,16 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 
 <table>
 <tr>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/Prunning-Tech"><img src="project-0.svg" alt="DMP-ESN"><br><strong>DMP-ESN ↗</strong></a><br><sub>Co-authored · Fork</sub><br>How pruning changes the dynamics of echo state networks. Co-authored with Sudip Laudari.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/CGCNN_tutorial"><img src="project-1.svg" alt="Crystal graph networks"><br><strong>Crystal graph networks ↗</strong></a><br><sub>Learning resource · Fork</sub><br>Turn crystal structures into graphs, build features and train a model.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/Python-Softcode"><img src="project-2.svg" alt="Python Softcode"><br><strong>Python Softcode ↗</strong></a><br><sub>Original</sub><br>My collection of Python shortcuts and examples for working with Unicode text.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/Machine_Learning_all_in_one"><img src="project-3.svg" alt="Machine learning"><br><strong>Machine learning ↗</strong></a><br><sub>Learning resource · Fork</sub><br>Explore computer vision, object detection and graph neural networks.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/Prunning-Tech"><img src="project-0.svg" alt="DMP-ESN"><br><strong>DMP-ESN ↗</strong></a><br><sub>Co-authored · Fork</sub><br>How pruning changes the dynamics of echo state networks. Co-authored with Sudip Laudari.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/CGCNN_tutorial"><img src="project-1.svg" alt="Crystal graph networks"><br><strong>Crystal graph networks ↗</strong></a><br><sub>Learning resource · Fork</sub><br>Turn crystal structures into graphs, build features and train a model.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/Python-Softcode"><img src="project-2.svg" alt="Python Softcode"><br><strong>Python Softcode ↗</strong></a><br><sub>Original</sub><br>My collection of Python shortcuts and examples for working with Unicode text.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/Machine_Learning_all_in_one"><img src="project-3.svg" alt="Machine learning"><br><strong>Machine learning ↗</strong></a><br><sub>Learning resource · Fork</sub><br>Explore computer vision, object detection and graph neural networks.</td>
 </tr>
 <tr>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/Data-Science"><img src="project-4.svg" alt="Data science"><br><strong>Data science ↗</strong></a><br><sub>Learning resource · Fork</sub><br>Compare regression and classification methods, including Titanic survival prediction.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/MLOps"><img src="project-5.svg" alt="MLOps"><br><strong>MLOps ↗</strong></a><br><sub>Learning resource · Fork</sub><br>Follow a model from deployment to monitoring and alerts.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp/Beginner-Data-Science-Projects"><img src="project-6.svg" alt="Applied data projects"><br><strong>Applied data projects ↗</strong></a><br><sub>Learning resource · Fork</sub><br>Practice sentiment analysis on guest reviews and predict customer churn.</td>
-<td width="25%" valign="top"><a href="https://github.com/info11pusp?tab=repositories"><img src="project-7.svg" alt="All repositories"><br><strong>All repositories ↗</strong></a><br><sub>View all</sub><br>Browse the complete collection on GitHub.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/Data-Science"><img src="project-4.svg" alt="Data science"><br><strong>Data science ↗</strong></a><br><sub>Learning resource · Fork</sub><br>Compare regression and classification methods, including Titanic survival prediction.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/MLOps"><img src="project-5.svg" alt="MLOps"><br><strong>MLOps ↗</strong></a><br><sub>Learning resource · Fork</sub><br>Follow a model from deployment to monitoring and alerts.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa/Beginner-Data-Science-Projects"><img src="project-6.svg" alt="Applied data projects"><br><strong>Applied data projects ↗</strong></a><br><sub>Learning resource · Fork</sub><br>Practice sentiment analysis on guest reviews and predict customer churn.</td>
+<td width="25%" valign="top"><a href="https://github.com/Info11puspa?tab=repositories"><img src="project-7.svg" alt="All repositories"><br><strong>All repositories ↗</strong></a><br><sub>View all</sub><br>Browse the complete collection on GitHub.</td>
 </tr>
 </table>
 
