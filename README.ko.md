@@ -1,16 +1,18 @@
-<p align="center"><img src="Profile-header-typing-v2.gif" alt="Puspa Raj Adhikari profile header" width="100%"></p>
+<p align="center"><img src="Profile-header-typing-v3.gif" alt="Puspa Raj Adhikari profile header" width="100%"></p>
 
 ### 👋 안녕하세요!
 
 저는 재료과학, 밀도범함수이론(DFT) 시뮬레이션, 머신러닝을 결합해 연구합니다. 원자 구조가 재료의 특성을 어떻게 결정하는지 밝히고, 이를 바탕으로 전자소자용 소재를 설계합니다.
 
+**현재 거주지:** 대한민국 수원시
+
 <h4 align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a></h4>
 
 <p align="center"><a href="https://info11puspa.github.io/ko.html"><img src="Ferroelectric-three-stage-v2.gif" alt="Ferroelectric animation" width="780"></a></p>
 
-<p align="center"><a href="https://info11puspa.github.io/ko.html"><strong>Explore the interactive profile ↗</strong></a></p>
+<p align="center"><a href="https://info11puspa.github.io/ko.html"><strong>인터랙티브 프로필 보기 ↗</strong></a></p>
 
-[Website](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11pusp@skku.edu)
+[웹사이트](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [이메일](mailto:info11pusp@skku.edu)
 
 ## 더 얇은 박막도 1비트를 저장할 수 있을까요?
 
@@ -133,4 +135,5 @@ Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
 <a href="https://doi.org/10.3126/jist.v22i2.19595">Journal of Institute of Science and Technology 22(2), 63–69 ↗</a>
 
 </details>
+
 

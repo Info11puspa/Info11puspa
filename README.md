@@ -1,8 +1,10 @@
-<p align="center"><img src="Profile-header-typing-v2.gif" alt="Puspa Raj Adhikari profile header" width="100%"></p>
+<p align="center"><img src="Profile-header-typing-v3.gif" alt="Puspa Raj Adhikari profile header" width="100%"></p>
 
 ### 👋 Greetings everyone!
 
 I work at the intersection of materials science, density functional theory (DFT) simulations and machine learning. I study how atomic structure shapes material properties and use those insights to design electronic materials.
+
+**Current address:** Suwon, South Korea
 
 <h4 align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a></h4>
 
@@ -134,4 +136,5 @@ How do copper, silver and gold change the way BiOBr responds to light?
 <a href="https://doi.org/10.3126/jist.v22i2.19595">Journal of Institute of Science and Technology 22(2), 63–69 ↗</a>
 
 </details>
+
 
