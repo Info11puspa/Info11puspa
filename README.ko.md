@@ -1,16 +1,14 @@
+<p align="center"><img src="Profile-header.png" alt="Puspa Raj Adhikari profile header" width="100%"></p>
+
 <p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a></p>
 
-[전체 interactive profile खोल्नुहोस् ↗](https://info11puspa.github.io/ko.html)
+저는 재료과학, 밀도범함수이론(DFT) 시뮬레이션, 머신러닝을 결합해 연구합니다. 원자 구조가 재료의 특성을 어떻게 결정하는지 밝히고, 이를 바탕으로 전자소자용 소재를 설계합니다.
 
-<p align="center"><em><strong>“연구란 모두가 본 것을 보고, 아무도 생각하지 못한 것을 생각하는 것이다.”</strong></em></p>
+<p align="center"><a href="https://info11puspa.github.io/ko.html"><img src="Ferroelectric-animated.gif" alt="Ferroelectric animation" width="780"></a></p>
 
-<a href="https://info11puspa.github.io/ko.html"><img src="Ferroelectric-animated.gif" alt="강유전체 박막의 분극 회복" width="680"></a>
+<p align="center"><a href="https://info11puspa.github.io/ko.html"><strong>Explore the interactive profile ↗</strong></a></p>
 
-[Website](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [이메일](mailto:info11pusp@skku.edu)
-
-저는 재료과학과 밀도범함수이론(DFT) 시뮬레이션, 머신러닝을 결합해 연구합니다. 원자 구조가 재료의 특성을 어떻게 결정하는지 밝히고, 이를 바탕으로 전자소자용 소재를 설계합니다.
-
-대한민국 수원에 있는 **성균관대학교**에서 박사 학위를 받았습니다. 제 연구는 네팔 트리부반대학교에서 시작되었습니다.
+[Website](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11pusp@skku.edu)
 
 ## 더 얇은 박막도 1비트를 저장할 수 있을까요?
 
@@ -81,3 +79,4 @@
 ## 공동 연구 및 자문
 
 강유전체, 산화물 표면 및 이차원 반도체 분야의 공동 연구와 자문을 환영합니다. 연구 중인 재료와 해결하고 싶은 질문을 [이메일](mailto:info11pusp@skku.edu)로 알려 주세요.
+

@@ -1,16 +1,14 @@
+<p align="center"><img src="Profile-header.png" alt="Puspa Raj Adhikari profile header" width="100%"></p>
+
 <p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a></p>
 
-<p align="center"><a href="https://info11puspa.github.io/profile.html"><strong>▶ Explore the interactive profile</strong></a></p>
+I work at the intersection of materials science, density functional theory (DFT) simulations and machine learning. I study how atomic structure shapes material properties and use those insights to design electronic materials.
 
-<p align="center"><em><strong>“Research is to see what everybody else has seen, and to think what nobody else has thought.”</strong></em></p>
+<p align="center"><a href="https://info11puspa.github.io/profile.html"><img src="Ferroelectric-animated.gif" alt="Ferroelectric animation" width="780"></a></p>
 
-<a href="https://info11puspa.github.io/profile.html"><img src="Ferroelectric-animated.gif" alt="Ferroelectric thin film recovery" width="680"></a>
+<p align="center"><a href="https://info11puspa.github.io/profile.html"><strong>Explore the interactive profile ↗</strong></a></p>
 
 [Website](https://info11puspa.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11pusp@skku.edu)
-
-I combine materials science, density functional theory (DFT) simulations and machine learning to understand how atoms and electrons shape the properties of materials and to design new materials for electronic devices.
-
-I earned my PhD at **Sungkyunkwan University** in Suwon, South Korea. My research journey began at Tribhuvan University in Nepal.
 
 ## Can a thinner film still hold a bit?
 
