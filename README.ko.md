@@ -16,11 +16,10 @@
 
 소자가 작아져도 강유전체 박막의 분극을 유지하는 방법을 연구합니다. 표면 전하가 충분히 차폐되지 않으면 초박막에서 안정적인 분극이 사라질 수 있습니다. 이 경우 분극을 이용하는 메모리 셀은 저장된 정보를 잃을 수 있습니다. 두께가 같아도 주변 환경에서 공급된 전하가 탈분극장을 차폐하면 안정적인 분극을 회복할 수 있습니다. 이를 위해 박막과 주변 환경을 함께 설계합니다. [관련 실험 연구](https://doi.org/10.1103/PhysRevLett.107.187602)
 
-| 01 · DFT 시뮬레이션 | 02 · 머신러닝 | 03 · 양자역학 |
-| --- | --- | --- |
-| 조건이 바뀌어도 안정적인 원자 구조는 무엇일까요? | 결정 구조로 재료의 특성을 예측할 수 있을까요? | 전자 상태는 재료의 거동을 어떻게 결정할까요? |
-
-<a href="https://info11puspa.github.io/ko.html"><img src="Research-animated.gif" alt="DFT, 머신러닝, 양자역학" width="100%"></a>
+| **01 · DFT 시뮬레이션** | **02 · 머신러닝 및 AI** | **03 · 양자역학** |
+| :---: | :---: | :---: |
+| $\displaystyle \left[-\frac{\hbar^2}{2m_e}\nabla^2+V_{\mathrm{eff}}[n]\right]\varphi_i=\varepsilon_i\varphi_i$ | $\displaystyle \text{Atoms}\;\longrightarrow\;\mathcal G=(V,E)\;\longrightarrow\;\hat y$ | $\displaystyle i\hbar\frac{\partial\Psi}{\partial t}=\hat H\Psi$ |
+| 콘–샴 방정식 | 결정 그래프 → 신경망 → 물성 예측 | 슈뢰딩거 방정식 |
 
 ## 연구 관심 분야
 
