@@ -1,10 +1,10 @@
-<p align="center"><img src="Profile-header-typing.gif" alt="Puspa Raj Adhikari profile header" width="100%"></p>
+<p align="center"><img src="Profile-header-typing-v2.gif" alt="Puspa Raj Adhikari profile header" width="100%"></p>
 
 ### 👋 안녕하세요!
 
 저는 재료과학, 밀도범함수이론(DFT) 시뮬레이션, 머신러닝을 결합해 연구합니다. 원자 구조가 재료의 특성을 어떻게 결정하는지 밝히고, 이를 바탕으로 전자소자용 소재를 설계합니다.
 
-<p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a></p>
+<h4 align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a></h4>
 
 <p align="center"><a href="https://info11puspa.github.io/ko.html"><img src="Ferroelectric-three-stage-v2.gif" alt="Ferroelectric animation" width="780"></a></p>
 
@@ -81,6 +81,7 @@
 ## 공동 연구 및 자문
 
 강유전체, 산화물 표면 및 이차원 반도체 분야의 공동 연구와 자문을 환영합니다. 연구 중인 재료와 해결하고 싶은 질문을 [이메일](mailto:info11pusp@skku.edu)로 알려 주세요.
+
 
 
 

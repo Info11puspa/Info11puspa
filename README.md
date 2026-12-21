@@ -1,10 +1,10 @@
-<p align="center"><img src="Profile-header-typing.gif" alt="Puspa Raj Adhikari profile header" width="100%"></p>
+<p align="center"><img src="Profile-header-typing-v2.gif" alt="Puspa Raj Adhikari profile header" width="100%"></p>
 
 ### 👋 Greetings everyone!
 
 I work at the intersection of materials science, density functional theory (DFT) simulations and machine learning. I study how atomic structure shapes material properties and use those insights to design electronic materials.
 
-<p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a></p>
+<h4 align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a></h4>
 
 <p align="center"><a href="https://info11puspa.github.io/profile.html"><img src="Ferroelectric-three-stage-v2.gif" alt="Ferroelectric animation" width="780"></a></p>
 
@@ -78,6 +78,7 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 ## Collaborate with me
 
 I welcome research collaborations and consulting enquiries on ferroelectric materials, oxide surfaces and 2D semiconductors. [Email me](mailto:info11pusp@skku.edu) with the material you are studying and the question you want to answer.
+
 
 
 
