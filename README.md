@@ -81,7 +81,7 @@ Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
 
 ![GitHub contribution and repository statistics](github-stats.svg)
 
-<sub>Contribution counts cover the past year. Cards refresh daily from GitHub.</sub>
+<sub>Contribution counts cover the past year. Snapshot: 21 December 2026.</sub>
 
 ## Selected publications
 
@@ -97,6 +97,7 @@ Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
 ## Collaborate with me
 
 I welcome research collaborations and consulting enquiries on ferroelectric materials, oxide surfaces and 2D semiconductors. [Email me](mailto:info11pusp@skku.edu) with the material you are studying and the question you want to answer.
+
 
 
 
