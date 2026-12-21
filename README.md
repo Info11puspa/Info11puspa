@@ -4,7 +4,7 @@
 
 ![Puspa Raj Adhikari (PhD) — ferroelectric thin films and surface screening, schematic](banner.svg)
 
-[Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11puspa@gmail.com)
+[Website](https://info11pusp.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=czUGZyMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/info11puspa/) · [ResearchGate](https://www.researchgate.net/profile/Puspa-Adhikari) · [Email](mailto:info11pusp@skku.edu)
 
 I combine materials science, density functional theory (DFT) simulations and machine learning to understand how atoms and electrons shape the properties of materials and to design new materials for electronic devices.
 
@@ -76,4 +76,4 @@ I study how to keep ferroelectric films polarized as devices shrink. With poor s
 
 ## Collaborate with me
 
-I welcome research collaborations and consulting enquiries on ferroelectric materials, oxide surfaces and 2D semiconductors. [Email me](mailto:info11puspa@gmail.com) with the material you are studying and the question you want to answer.
+I welcome research collaborations and consulting enquiries on ferroelectric materials, oxide surfaces and 2D semiconductors. [Email me](mailto:info11pusp@skku.edu) with the material you are studying and the question you want to answer.
