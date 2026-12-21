@@ -74,16 +74,6 @@ Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
 </tr>
 </table>
 
-## 기여 활동
-
-![지난 1년간의 GitHub 기여 활동](contribution-activity.svg)
-
-## GitHub 통계
-
-![GitHub 기여 및 저장소 통계](github-stats.svg)
-
-<sub>기여 횟수는 지난 1년을 기준으로 합니다. 집계일: 2026년 12월 21일.</sub>
-
 ## 나의 연구 기여
 
 [전체 논문 보기 ↗](https://scholar.google.com/citations?user=czUGZyMAAAAJ)
@@ -136,4 +126,7 @@ Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
 
 </details>
 
+## 공동 연구 및 연락
+
+강유전체 박막, DFT 시뮬레이션, 2차원 소재 및 머신러닝 분야의 공동 연구에 관심이 있으시면 [이메일을 보내 주세요](mailto:info11pusp@skku.edu).
 

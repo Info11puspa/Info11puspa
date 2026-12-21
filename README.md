@@ -75,16 +75,6 @@ Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
 </tr>
 </table>
 
-## Contribution Activity
-
-![Contribution activity over the past year](contribution-activity.svg)
-
-## GitHub Stats
-
-![GitHub contribution and repository statistics](github-stats.svg)
-
-<sub>Contribution counts cover the past year. Snapshot: 21 December 2026.</sub>
-
 ## My Research Contributions
 
 [All publications ↗](https://scholar.google.com/citations?user=czUGZyMAAAAJ)
@@ -137,4 +127,7 @@ How do copper, silver and gold change the way BiOBr responds to light?
 
 </details>
 
+## Collaborations & Contact
+
+For research collaborations on ferroelectric thin films, DFT simulations, 2D materials, and machine learning, please [email me](mailto:info11pusp@skku.edu).
 
