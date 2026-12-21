@@ -83,16 +83,57 @@ Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
 
 <sub>Contribution counts cover the past year. Snapshot: 21 December 2026.</sub>
 
-## Selected publications
+## My Research Contributions
 
-| Year | Paper | Journal |
-| --- | --- | --- |
-| 2026 | [Defect-Engineered Monolayer MoS₂ via Chemical Etching](https://scholar.google.com/scholar?q=Defect-Engineered%20Monolayer%20MoS%E2%82%82%20via%20Chemical%20Etching) | Small Methods 10(4), e02137 |
-| 2024 | [Complete Mapping of Thermodynamic Stability of Ternary Oxide SrTiO₃ (001) Surface at Finite Temperatures](https://scholar.google.com/scholar?q=Complete%20Mapping%20of%20Thermodynamic%20Stability%20of%20Ternary%20Oxide%20SrTiO%E2%82%83%20(001)%20Surface%20at%20Finite%20Temperatures) | Advanced Science 11(41), 2405450 |
-| 2021 | [Half-Metallic and Magnetic Properties for Cu₂O Nanowire](https://scholar.google.com/scholar?q=Half-Metallic%20and%20Magnetic%20Properties%20for%20Cu%E2%82%82O%20Nanowire) | Materials Today: Proceedings 47, 6526–6535 |
-| 2021 | [Diameter Dependent Structural and Electronic Properties of TiC Nanotubes](https://scholar.google.com/scholar?q=Diameter%20Dependent%20Structural%20and%20Electronic%20Properties%20of%20TiC%20Nanotubes) | Materials Today: Proceedings 47, 6536–6544 |
-| 2019 | [Electronic and Structural Study of Hexagonal TiC Nanowires: Ab-Initio Study](https://scholar.google.com/scholar?q=Electronic%20and%20Structural%20Study%20of%20Hexagonal%20TiC%20Nanowires%3A%20Ab-Initio%20Study) | BIBECHANA 16, 7–14 |
-| 2018 | [First Principles Study of Electronic and Optical Properties of Pristine and X (Cu, Ag and Au) Doped BiOBr](https://doi.org/10.3126/jist.v22i2.19595) | Journal of Institute of Science and Technology 22(2), 63–69 |
+[All publications ↗](https://scholar.google.com/citations?user=czUGZyMAAAAJ)
+
+<details open>
+<summary><strong>2026 · MoS₂</strong> — Defect-Engineered Monolayer MoS₂ via Chemical Etching</summary>
+
+How can chemical etching introduce defects into a single layer of molybdenum disulfide?  
+<a href="https://scholar.google.com/scholar?q=Defect-Engineered%20Monolayer%20MoS%E2%82%82%20via%20Chemical%20Etching">Small Methods 10(4), e02137 ↗</a>
+
+</details>
+
+<details>
+<summary><strong>2024 · SrTiO₃</strong> — Complete Mapping of Thermodynamic Stability of Ternary Oxide SrTiO₃ (001) Surface at Finite Temperatures</summary>
+
+Which surface structures remain stable as the temperature and chemical environment change?  
+<a href="https://scholar.google.com/scholar?q=Complete%20Mapping%20of%20Thermodynamic%20Stability%20of%20Ternary%20Oxide%20SrTiO%E2%82%83%20(001)%20Surface%20at%20Finite%20Temperatures">Advanced Science 11(41), 2405450 ↗</a>
+
+</details>
+
+<details>
+<summary><strong>2021 · Cu₂O</strong> — Half-Metallic and Magnetic Properties for Cu₂O Nanowire</summary>
+
+How does a square or hexagonal cross-section affect a nanowire’s electronic and magnetic properties?  
+<a href="https://scholar.google.com/scholar?q=Half-Metallic%20and%20Magnetic%20Properties%20for%20Cu%E2%82%82O%20Nanowire">Materials Today: Proceedings 47, 6526–6535 ↗</a>
+
+</details>
+
+<details>
+<summary><strong>2021 · TiC</strong> — Diameter Dependent Structural and Electronic Properties of TiC Nanotubes</summary>
+
+How does tube diameter affect zigzag and armchair structures?  
+<a href="https://scholar.google.com/scholar?q=Diameter%20Dependent%20Structural%20and%20Electronic%20Properties%20of%20TiC%20Nanotubes">Materials Today: Proceedings 47, 6536–6544 ↗</a>
+
+</details>
+
+<details>
+<summary><strong>2019 · TiC</strong> — Electronic and Structural Study of Hexagonal TiC Nanowires: Ab-Initio Study</summary>
+
+What changes when relativistic corrections enter a nanowire calculation?  
+<a href="https://scholar.google.com/scholar?q=Electronic%20and%20Structural%20Study%20of%20Hexagonal%20TiC%20Nanowires%3A%20Ab-Initio%20Study">BIBECHANA 16, 7–14 ↗</a>
+
+</details>
+
+<details>
+<summary><strong>2018 · BiOBr</strong> — First Principles Study of Electronic and Optical Properties of Pristine and X (Cu, Ag and Au) Doped BiOBr</summary>
+
+How do copper, silver and gold change the way BiOBr responds to light?  
+<a href="https://doi.org/10.3126/jist.v22i2.19595">Journal of Institute of Science and Technology 22(2), 63–69 ↗</a>
+
+</details>
 
 ## Collaborate with me
 

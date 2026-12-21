@@ -82,16 +82,57 @@ Schrödinger: iℏ ∂Ψ/∂t = ĤΨ
 
 <sub>기여 횟수는 지난 1년을 기준으로 합니다. 집계일: 2026년 12월 21일.</sub>
 
-## 주요 논문
+## 나의 연구 기여
 
-| 연도 | 논문 | 학술지 |
-| --- | --- | --- |
-| 2026 | [화학적 식각을 통한 단층 MoS₂의 결함 제어](https://scholar.google.com/scholar?q=Defect-Engineered%20Monolayer%20MoS%E2%82%82%20via%20Chemical%20Etching) | Small Methods 10(4), e02137 |
-| 2024 | [유한 온도에서 삼원계 산화물 SrTiO₃ (001) 표면의 열역학적 안정성 전 영역 매핑](https://scholar.google.com/scholar?q=Complete%20Mapping%20of%20Thermodynamic%20Stability%20of%20Ternary%20Oxide%20SrTiO%E2%82%83%20(001)%20Surface%20at%20Finite%20Temperatures) | Advanced Science 11(41), 2405450 |
-| 2021 | [Cu₂O 나노와이어의 반금속성 및 자기적 특성](https://scholar.google.com/scholar?q=Half-Metallic%20and%20Magnetic%20Properties%20for%20Cu%E2%82%82O%20Nanowire) | Materials Today: Proceedings 47, 6526–6535 |
-| 2021 | [TiC 나노튜브의 직경에 따른 구조적·전자적 특성](https://scholar.google.com/scholar?q=Diameter%20Dependent%20Structural%20and%20Electronic%20Properties%20of%20TiC%20Nanotubes) | Materials Today: Proceedings 47, 6536–6544 |
-| 2019 | [육각형 TiC 나노와이어의 전자 구조와 원자 구조에 관한 제일원리 연구](https://scholar.google.com/scholar?q=Electronic%20and%20Structural%20Study%20of%20Hexagonal%20TiC%20Nanowires%3A%20Ab-Initio%20Study) | BIBECHANA 16, 7–14 |
-| 2018 | [순수 BiOBr 및 X(Cu, Ag, Au)가 도핑된 BiOBr의 전자적·광학적 특성에 관한 제일원리 연구](https://doi.org/10.3126/jist.v22i2.19595) | Journal of Institute of Science and Technology 22(2), 63–69 |
+[전체 논문 보기 ↗](https://scholar.google.com/citations?user=czUGZyMAAAAJ)
+
+<details open>
+<summary><strong>2026 · MoS₂</strong> — 화학적 식각을 통한 단층 MoS₂의 결함 제어</summary>
+
+화학적 식각으로 단층 이황화몰리브덴에 어떻게 결함을 만들 수 있을까요?  
+<a href="https://scholar.google.com/scholar?q=Defect-Engineered%20Monolayer%20MoS%E2%82%82%20via%20Chemical%20Etching">Small Methods 10(4), e02137 ↗</a>
+
+</details>
+
+<details>
+<summary><strong>2024 · SrTiO₃</strong> — 유한 온도에서 삼원계 산화물 SrTiO₃ (001) 표면의 열역학적 안정성 전 영역 매핑</summary>
+
+온도와 화학적 환경이 변할 때 어떤 표면 구조가 안정적으로 유지될까요?  
+<a href="https://scholar.google.com/scholar?q=Complete%20Mapping%20of%20Thermodynamic%20Stability%20of%20Ternary%20Oxide%20SrTiO%E2%82%83%20(001)%20Surface%20at%20Finite%20Temperatures">Advanced Science 11(41), 2405450 ↗</a>
+
+</details>
+
+<details>
+<summary><strong>2021 · Cu₂O</strong> — Cu₂O 나노와이어의 반금속성 및 자기적 특성</summary>
+
+나노와이어의 단면이 정사각형일 때와 육각형일 때 전자적·자기적 특성은 어떻게 달라질까요?  
+<a href="https://scholar.google.com/scholar?q=Half-Metallic%20and%20Magnetic%20Properties%20for%20Cu%E2%82%82O%20Nanowire">Materials Today: Proceedings 47, 6526–6535 ↗</a>
+
+</details>
+
+<details>
+<summary><strong>2021 · TiC</strong> — TiC 나노튜브의 직경에 따른 구조적·전자적 특성</summary>
+
+나노튜브의 직경은 지그재그형과 암체어형 구조에 어떤 영향을 미칠까요?  
+<a href="https://scholar.google.com/scholar?q=Diameter%20Dependent%20Structural%20and%20Electronic%20Properties%20of%20TiC%20Nanotubes">Materials Today: Proceedings 47, 6536–6544 ↗</a>
+
+</details>
+
+<details>
+<summary><strong>2019 · TiC</strong> — 육각형 TiC 나노와이어의 전자 구조와 원자 구조에 관한 제일원리 연구</summary>
+
+나노와이어 계산에 상대론적 보정을 적용하면 무엇이 달라질까요?  
+<a href="https://scholar.google.com/scholar?q=Electronic%20and%20Structural%20Study%20of%20Hexagonal%20TiC%20Nanowires%3A%20Ab-Initio%20Study">BIBECHANA 16, 7–14 ↗</a>
+
+</details>
+
+<details>
+<summary><strong>2018 · BiOBr</strong> — 순수 BiOBr 및 X(Cu, Ag, Au)가 도핑된 BiOBr의 전자적·광학적 특성에 관한 제일원리 연구</summary>
+
+구리, 은, 금은 BiOBr이 빛에 반응하는 방식을 어떻게 바꿀까요?  
+<a href="https://doi.org/10.3126/jist.v22i2.19595">Journal of Institute of Science and Technology 22(2), 63–69 ↗</a>
+
+</details>
 
 ## 공동 연구 및 자문
 
